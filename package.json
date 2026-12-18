@@ -1,0 +1,9 @@
+{
+  "name": "ai-voice-car",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voice-controlled ESP32 car with a chatbot: phone web app + ESP32 firmware",
+  "scripts": {
+    "test": "node tests/parser_test.js"
+  }
+}
